@@ -5,3 +5,8 @@
     * [5.10.2019](protocols-tr-5.10.2019)
 - **ПО**
 	* [структура управления](control-structure)
+- ***Бортовые системы*
+	* [БКУ](./systems/bku)
+	* [ССКУ](./systems/ssku)
+	* [СЭП](./systems/sep)
+	* [СМК](./systems/smk)
